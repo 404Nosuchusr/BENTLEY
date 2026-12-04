@@ -30,6 +30,28 @@ Intimate, warm-against-cold, quiet emotional space portrait.
 
 ---
 
+Building two fully free & open-source KDE Plasma themes from the ground up 
+
+BENTLEY & BRIXTON — engineered with strict color systems, complete light/dark parity, and a custom icon set covering Devices, Widgets, and the Kali Top 100 apps.
+
+I’ve been grinding the icons since October. Shared light + dark icon variants across both themes. Matching wallpapers. Custom widgets. Full install scripts included. Direct downloads in ZIP + TAR.
+
+BENTLEY drops 01/01/2027.
+BRIXTON release: TBD.
+
+Biggest remaining hurdle is finishing the full icon coverage. Hard advertising push starts the next day.
+
+Once BRIXTON is locked I’ll add animated splash screens, custom window-movement effects, and multiple cursor variations.
+
+This is proper Plasma theming — free, open source, and built to last.
+
+Anyone who wants to jump in with ideas, feedback, or contribute to development is welcome. Let’s build these together.
+
+Wallpaper / illustration credit: I’m actively trying to identify and properly credit the original artists of the pieces used for inspiration and color reference. If you know who created any of the artworks shown, please drop their name or link in the comments so I can reach out, negotiate proper licensing, and give full credit. Licenses on both themes need to be complete and up to date.
+
+#KDEPlasma #PlasmaThemes #KDE #LinuxThemes #OpenSource #DesktopRice #BentleyTheme #BrixtonTheme #KaliLinux #CustomIcons #FreeSoftware
+
+
 ## Color Theory Summary
 
 **BENTLEY** works with higher chroma and stronger temperature contrast than its sibling system (BRIXTON).  
