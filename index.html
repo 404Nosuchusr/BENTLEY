@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BENTLEY Color Themes</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #1a1a21;
+      --text: #f0f0f5;
+      --muted: #9a9aa8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 60px; }
+    h1 { font-size: 3rem; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); font-size: 1.15rem; }
+    .theme { background: var(--card); border-radius: 16px; padding: 32px; margin-bottom: 40px; }
+    .theme h2 { font-size: 1.75rem; margin-bottom: 4px; }
+    .theme .version { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
+    .variants { display: grid; gap: 24px; }
+    .variant h3 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .swatches { display: flex; height: 72px; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+    .swatch { flex: 1; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; }
+    .swatch span { font-size: 0.7rem; font-weight: 600; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,0.6); background: rgba(0,0,0,0.25); padding: 2px 6px; border-radius: 4px; }
+    footer { text-align: center; margin-top: 60px; color: var(--muted); font-size: 0.9rem; }
+    a { color: #a78bfa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BENTLEY</h1>
+      <p class="subtitle">Color Themes · Bubble & gum + COSMOS</p>
+    </header>
+
+    <section class="theme">
+      <h2>Bubble & gum</h2>
+      <p class="version">V:1.0.0 · Playful · Soft-pop · Dreamy</p>
+      <div class="variants">
+        <div class="variant">
+          <h3>Variant A</h3>
+          <div class="swatches">
+            <div class="swatch" style="background:#323A51"><span>#323A51</span></div>
+            <div class="swatch" style="background:#F771A3"><span>#F771A3</span></div>
+            <div class="swatch" style="background:#CE91BD"><span>#CE91BD</span></div>
+            <div class="swatch" style="background:#647B8B"><span>#647B8B</span></div>
+          </div>
+        </div>
+        <div class="variant">
+          <h3>Variant B</h3>
+          <div class="swatches">
+            <div class="swatch" style="background:#4CB2D6"><span>#4CB2D6</span></div>
+            <div class="swatch" style="background:#F771A3"><span>#F771A3</span></div>
+            <div class="swatch" style="background:#E1E3BB"><span>#E1E3BB</span></div>
+            <div class="swatch" style="background:#FDAD3A"><span>#FDAD3A</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme">
+      <h2>COSMOS</h2>
+      <p class="version">V:1.0.0 · Intimate · Warm-against-cold · Emotional</p>
+      <div class="variants">
+        <div class="variant">
+          <h3>Variant A</h3>
+          <div class="swatches">
+            <div class="swatch" style="background:#2F2E3C"><span>#2F2E3C</span></div>
+            <div class="swatch" style="background:#0F131F"><span>#0F131F</span></div>
+            <div class="swatch" style="background:#453132"><span>#453132</span></div>
+            <div class="swatch" style="background:#8897A5"><span>#8897A5</span></div>
+          </div>
+        </div>
+        <div class="variant">
+          <h3>Variant B</h3>
+          <div class="swatches">
+            <div class="swatch" style="background:#D86C48"><span>#D86C48</span></div>
+            <div class="swatch" style="background:#64555A"><span>#64555A</span></div>
+            <div class="swatch" style="background:#93776B"><span>#93776B</span></div>
+            <div class="swatch" style="background:#B0B8A3"><span>#B0B8A3</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Part of the BRIXTON × BENTLEY color system</p>
+      <p style="margin-top:8px"><a href="https://github.com/404Nosuchusr/BENTLEY">View on GitHub</a></p>
+    </footer>
+  </div>
+</body>
+</html>
