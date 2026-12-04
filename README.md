@@ -1,3 +1,5 @@
+<img width="698" height="684" alt="COSMOS" src="https://github.com/user-attachments/assets/3b648781-7bd1-41d0-8da6-902929ee7073" />
+<img width="698" height="684" alt="BUBBLE   GUM" src="https://github.com/user-attachments/assets/f4a0e649-4858-4339-8e90-8f3427b8749e" />
 # BENTLEY Color Themes
 
 **BENTLEY** is a curated color system featuring two complementary themes designed for expressive, emotional, and cinematic visual work.
